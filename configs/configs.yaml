@@ -1,0 +1,12 @@
+paths:
+  input_dir: "C:/Users/ADMIN/OneDrive/Desktop/Prj2/Input"
+  input_file: "C:/Users/ADMIN/OneDrive/Desktop/Prj2/Input/products-0-200000.csv"
+  output_dir: "C:/Users/ADMIN/OneDrive/Desktop/Prj2/Output"
+  logs_dir: "C:/Users/ADMIN/OneDrive/Desktop/Prj2/logs"
+
+requests:
+  retry_attempts: 3
+
+processing:
+  batch_size: 1000
+  max_workers: 30
