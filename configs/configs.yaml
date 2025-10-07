@@ -9,4 +9,4 @@ requests:
 
 processing:
   batch_size: 1000
-  max_workers: 30
+  max_workers: 35

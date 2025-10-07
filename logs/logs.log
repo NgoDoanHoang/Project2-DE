@@ -1,0 +1,808 @@
+2025-10-07 12:45:14,681 - INFO - Processed block: 0 to 1000
+2025-10-07 12:45:14,681 - INFO - Total failed in this block: 	0 files
+2025-10-07 12:45:14,681 - INFO - Total time taken for this block: 100.21 seconds
+2025-10-07 12:45:14,681 - INFO - 
+2025-10-07 12:47:21,403 - INFO - Processed block: 1000 to 2000
+2025-10-07 12:47:21,403 - INFO - Total failed in this block: 	6 files
+2025-10-07 12:47:21,404 - INFO - Total time taken for this block: 126.72 seconds
+2025-10-07 12:47:21,404 - INFO - 
+2025-10-07 12:49:12,275 - INFO - Processed block: 2000 to 3000
+2025-10-07 12:49:12,276 - INFO - Total failed in this block: 	0 files
+2025-10-07 12:49:12,276 - INFO - Total time taken for this block: 110.87 seconds
+2025-10-07 12:49:12,276 - INFO - 
+2025-10-07 12:50:56,605 - INFO - Processed block: 3000 to 4000
+2025-10-07 12:50:56,605 - INFO - Total failed in this block: 	0 files
+2025-10-07 12:50:56,605 - INFO - Total time taken for this block: 104.33 seconds
+2025-10-07 12:50:56,606 - INFO - 
+2025-10-07 12:52:43,319 - INFO - Processed block: 4000 to 5000
+2025-10-07 12:52:43,319 - INFO - Total failed in this block: 	8 files
+2025-10-07 12:52:43,319 - INFO - Total time taken for this block: 106.71 seconds
+2025-10-07 12:52:43,319 - INFO - 
+2025-10-07 12:54:19,058 - INFO - Processed block: 5000 to 6000
+2025-10-07 12:54:19,058 - INFO - Total failed in this block: 	4 files
+2025-10-07 12:54:19,058 - INFO - Total time taken for this block: 95.74 seconds
+2025-10-07 12:54:19,058 - INFO - 
+2025-10-07 12:55:51,925 - INFO - Processed block: 6000 to 7000
+2025-10-07 12:55:51,925 - INFO - Total failed in this block: 	0 files
+2025-10-07 12:55:51,926 - INFO - Total time taken for this block: 92.87 seconds
+2025-10-07 12:55:51,926 - INFO - 
+2025-10-07 12:57:37,083 - INFO - Processed block: 7000 to 8000
+2025-10-07 12:57:37,083 - INFO - Total failed in this block: 	0 files
+2025-10-07 12:57:37,083 - INFO - Total time taken for this block: 105.16 seconds
+2025-10-07 12:57:37,083 - INFO - 
+2025-10-07 12:59:28,767 - INFO - Processed block: 8000 to 9000
+2025-10-07 12:59:28,767 - INFO - Total failed in this block: 	0 files
+2025-10-07 12:59:28,767 - INFO - Total time taken for this block: 111.68 seconds
+2025-10-07 12:59:28,767 - INFO - 
+2025-10-07 13:01:07,852 - INFO - Processed block: 9000 to 10000
+2025-10-07 13:01:07,852 - INFO - Total failed in this block: 	2 files
+2025-10-07 13:01:07,852 - INFO - Total time taken for this block: 99.08 seconds
+2025-10-07 13:01:07,852 - INFO - 
+2025-10-07 13:02:44,197 - INFO - Processed block: 10000 to 11000
+2025-10-07 13:02:44,197 - INFO - Total failed in this block: 	8 files
+2025-10-07 13:02:44,197 - INFO - Total time taken for this block: 96.34 seconds
+2025-10-07 13:02:44,197 - INFO - 
+2025-10-07 13:04:25,073 - INFO - Processed block: 11000 to 12000
+2025-10-07 13:04:25,073 - INFO - Total failed in this block: 	0 files
+2025-10-07 13:04:25,073 - INFO - Total time taken for this block: 100.87 seconds
+2025-10-07 13:04:25,073 - INFO - 
+2025-10-07 13:06:04,119 - INFO - Processed block: 12000 to 13000
+2025-10-07 13:06:04,119 - INFO - Total failed in this block: 	0 files
+2025-10-07 13:06:04,119 - INFO - Total time taken for this block: 99.04 seconds
+2025-10-07 13:06:04,119 - INFO - 
+2025-10-07 13:07:48,224 - INFO - Processed block: 13000 to 14000
+2025-10-07 13:07:48,224 - INFO - Total failed in this block: 	0 files
+2025-10-07 13:07:48,224 - INFO - Total time taken for this block: 104.1 seconds
+2025-10-07 13:07:48,224 - INFO - 
+2025-10-07 13:09:27,217 - INFO - Processed block: 14000 to 15000
+2025-10-07 13:09:27,217 - INFO - Total failed in this block: 	0 files
+2025-10-07 13:09:27,217 - INFO - Total time taken for this block: 98.99 seconds
+2025-10-07 13:09:27,217 - INFO - 
+2025-10-07 13:11:15,681 - INFO - Processed block: 15000 to 16000
+2025-10-07 13:11:15,681 - INFO - Total failed in this block: 	0 files
+2025-10-07 13:11:15,681 - INFO - Total time taken for this block: 108.46 seconds
+2025-10-07 13:11:15,681 - INFO - 
+2025-10-07 13:12:56,587 - INFO - Processed block: 16000 to 17000
+2025-10-07 13:12:56,588 - INFO - Total failed in this block: 	0 files
+2025-10-07 13:12:56,588 - INFO - Total time taken for this block: 100.9 seconds
+2025-10-07 13:12:56,588 - INFO - 
+2025-10-07 13:14:35,173 - INFO - Processed block: 17000 to 18000
+2025-10-07 13:14:35,173 - INFO - Total failed in this block: 	0 files
+2025-10-07 13:14:35,173 - INFO - Total time taken for this block: 98.58 seconds
+2025-10-07 13:14:35,173 - INFO - 
+2025-10-07 13:16:14,678 - INFO - Processed block: 18000 to 19000
+2025-10-07 13:16:14,678 - INFO - Total failed in this block: 	0 files
+2025-10-07 13:16:14,678 - INFO - Total time taken for this block: 99.5 seconds
+2025-10-07 13:16:14,678 - INFO - 
+2025-10-07 13:17:58,617 - INFO - Processed block: 19000 to 20000
+2025-10-07 13:17:58,617 - INFO - Total failed in this block: 	0 files
+2025-10-07 13:17:58,617 - INFO - Total time taken for this block: 103.94 seconds
+2025-10-07 13:17:58,618 - INFO - 
+2025-10-07 13:19:47,506 - INFO - Processed block: 20000 to 21000
+2025-10-07 13:19:47,507 - INFO - Total failed in this block: 	0 files
+2025-10-07 13:19:47,507 - INFO - Total time taken for this block: 108.89 seconds
+2025-10-07 13:19:47,507 - INFO - 
+2025-10-07 13:21:23,991 - INFO - Processed block: 21000 to 22000
+2025-10-07 13:21:23,991 - INFO - Total failed in this block: 	2 files
+2025-10-07 13:21:23,992 - INFO - Total time taken for this block: 96.48 seconds
+2025-10-07 13:21:23,992 - INFO - 
+2025-10-07 13:22:55,941 - INFO - Processed block: 22000 to 23000
+2025-10-07 13:22:55,941 - INFO - Total failed in this block: 	0 files
+2025-10-07 13:22:55,941 - INFO - Total time taken for this block: 91.95 seconds
+2025-10-07 13:22:55,941 - INFO - 
+2025-10-07 13:24:32,116 - INFO - Processed block: 23000 to 24000
+2025-10-07 13:24:32,116 - INFO - Total failed in this block: 	0 files
+2025-10-07 13:24:32,116 - INFO - Total time taken for this block: 96.17 seconds
+2025-10-07 13:24:32,116 - INFO - 
+2025-10-07 13:26:11,021 - INFO - Processed block: 24000 to 25000
+2025-10-07 13:26:11,021 - INFO - Total failed in this block: 	14 files
+2025-10-07 13:26:11,021 - INFO - Total time taken for this block: 98.9 seconds
+2025-10-07 13:26:11,021 - INFO - 
+2025-10-07 13:27:49,329 - INFO - Processed block: 25000 to 26000
+2025-10-07 13:27:49,329 - INFO - Total failed in this block: 	0 files
+2025-10-07 13:27:49,329 - INFO - Total time taken for this block: 98.31 seconds
+2025-10-07 13:27:49,329 - INFO - 
+2025-10-07 13:29:19,319 - INFO - Processed block: 26000 to 27000
+2025-10-07 13:29:19,320 - INFO - Total failed in this block: 	16 files
+2025-10-07 13:29:19,320 - INFO - Total time taken for this block: 89.99 seconds
+2025-10-07 13:29:19,320 - INFO - 
+2025-10-07 13:31:03,759 - INFO - Processed block: 27000 to 28000
+2025-10-07 13:31:03,759 - INFO - Total failed in this block: 	30 files
+2025-10-07 13:31:03,759 - INFO - Total time taken for this block: 104.44 seconds
+2025-10-07 13:31:03,759 - INFO - 
+2025-10-07 13:32:41,746 - INFO - Processed block: 28000 to 29000
+2025-10-07 13:32:41,746 - INFO - Total failed in this block: 	8 files
+2025-10-07 13:32:41,746 - INFO - Total time taken for this block: 97.99 seconds
+2025-10-07 13:32:41,746 - INFO - 
+2025-10-07 13:42:42,740 - INFO - Processed block: 29000 to 30000
+2025-10-07 13:42:42,740 - INFO - Total failed in this block: 	0 files
+2025-10-07 13:42:42,740 - INFO - Total time taken for this block: 600.99 seconds
+2025-10-07 13:42:42,740 - INFO - 
+2025-10-07 13:44:17,629 - INFO - Processed block: 30000 to 31000
+2025-10-07 13:44:17,629 - INFO - Total failed in this block: 	0 files
+2025-10-07 13:44:17,629 - INFO - Total time taken for this block: 94.89 seconds
+2025-10-07 13:44:17,630 - INFO - 
+2025-10-07 13:45:59,736 - INFO - Processed block: 31000 to 32000
+2025-10-07 13:45:59,736 - INFO - Total failed in this block: 	0 files
+2025-10-07 13:45:59,736 - INFO - Total time taken for this block: 102.1 seconds
+2025-10-07 13:45:59,736 - INFO - 
+2025-10-07 13:47:47,883 - INFO - Processed block: 32000 to 33000
+2025-10-07 13:47:47,883 - INFO - Total failed in this block: 	8 files
+2025-10-07 13:47:47,883 - INFO - Total time taken for this block: 108.15 seconds
+2025-10-07 13:47:47,883 - INFO - 
+2025-10-07 13:50:01,385 - INFO - Processed block: 33000 to 34000
+2025-10-07 13:50:01,385 - INFO - Total failed in this block: 	40 files
+2025-10-07 13:50:01,385 - INFO - Total time taken for this block: 133.5 seconds
+2025-10-07 13:50:01,385 - INFO - 
+2025-10-07 13:52:00,316 - INFO - Processed block: 34000 to 35000
+2025-10-07 13:52:00,316 - INFO - Total failed in this block: 	20 files
+2025-10-07 13:52:00,316 - INFO - Total time taken for this block: 118.93 seconds
+2025-10-07 13:52:00,316 - INFO - 
+2025-10-07 13:53:44,617 - INFO - Processed block: 35000 to 36000
+2025-10-07 13:53:44,617 - INFO - Total failed in this block: 	0 files
+2025-10-07 13:53:44,617 - INFO - Total time taken for this block: 104.3 seconds
+2025-10-07 13:53:44,617 - INFO - 
+2025-10-07 13:55:25,250 - INFO - Processed block: 36000 to 37000
+2025-10-07 13:55:25,250 - INFO - Total failed in this block: 	6 files
+2025-10-07 13:55:25,250 - INFO - Total time taken for this block: 100.63 seconds
+2025-10-07 13:55:25,250 - INFO - 
+2025-10-07 13:56:57,853 - INFO - Processed block: 37000 to 38000
+2025-10-07 13:56:57,854 - INFO - Total failed in this block: 	12 files
+2025-10-07 13:56:57,854 - INFO - Total time taken for this block: 92.6 seconds
+2025-10-07 13:56:57,854 - INFO - 
+2025-10-07 13:58:57,238 - INFO - Processed block: 38000 to 39000
+2025-10-07 13:58:57,238 - INFO - Total failed in this block: 	46 files
+2025-10-07 13:58:57,238 - INFO - Total time taken for this block: 119.38 seconds
+2025-10-07 13:58:57,238 - INFO - 
+2025-10-07 14:00:53,634 - INFO - Processed block: 39000 to 40000
+2025-10-07 14:00:53,634 - INFO - Total failed in this block: 	26 files
+2025-10-07 14:00:53,634 - INFO - Total time taken for this block: 116.4 seconds
+2025-10-07 14:00:53,634 - INFO - 
+2025-10-07 14:02:34,639 - INFO - Processed block: 40000 to 41000
+2025-10-07 14:02:34,639 - INFO - Total failed in this block: 	10 files
+2025-10-07 14:02:34,639 - INFO - Total time taken for this block: 101.0 seconds
+2025-10-07 14:02:34,639 - INFO - 
+2025-10-07 14:04:21,133 - INFO - Processed block: 41000 to 42000
+2025-10-07 14:04:21,133 - INFO - Total failed in this block: 	8 files
+2025-10-07 14:04:21,134 - INFO - Total time taken for this block: 106.49 seconds
+2025-10-07 14:04:21,134 - INFO - 
+2025-10-07 14:06:02,576 - INFO - Processed block: 42000 to 43000
+2025-10-07 14:06:02,576 - INFO - Total failed in this block: 	0 files
+2025-10-07 14:06:02,576 - INFO - Total time taken for this block: 101.44 seconds
+2025-10-07 14:06:02,577 - INFO - 
+2025-10-07 14:07:40,374 - INFO - Processed block: 43000 to 44000
+2025-10-07 14:07:40,374 - INFO - Total failed in this block: 	0 files
+2025-10-07 14:07:40,374 - INFO - Total time taken for this block: 97.8 seconds
+2025-10-07 14:07:40,374 - INFO - 
+2025-10-07 14:09:20,313 - INFO - Processed block: 44000 to 45000
+2025-10-07 14:09:20,313 - INFO - Total failed in this block: 	0 files
+2025-10-07 14:09:20,314 - INFO - Total time taken for this block: 99.94 seconds
+2025-10-07 14:09:20,314 - INFO - 
+2025-10-07 14:10:51,719 - INFO - Processed block: 45000 to 46000
+2025-10-07 14:10:51,719 - INFO - Total failed in this block: 	2 files
+2025-10-07 14:10:51,719 - INFO - Total time taken for this block: 91.4 seconds
+2025-10-07 14:10:51,719 - INFO - 
+2025-10-07 14:12:32,524 - INFO - Processed block: 46000 to 47000
+2025-10-07 14:12:32,525 - INFO - Total failed in this block: 	0 files
+2025-10-07 14:12:32,525 - INFO - Total time taken for this block: 100.8 seconds
+2025-10-07 14:12:32,525 - INFO - 
+2025-10-07 14:14:19,094 - INFO - Processed block: 47000 to 48000
+2025-10-07 14:14:19,094 - INFO - Total failed in this block: 	0 files
+2025-10-07 14:14:19,094 - INFO - Total time taken for this block: 106.57 seconds
+2025-10-07 14:14:19,094 - INFO - 
+2025-10-07 14:15:59,376 - INFO - Processed block: 48000 to 49000
+2025-10-07 14:15:59,376 - INFO - Total failed in this block: 	0 files
+2025-10-07 14:15:59,376 - INFO - Total time taken for this block: 100.28 seconds
+2025-10-07 14:15:59,376 - INFO - 
+2025-10-07 14:17:38,113 - INFO - Processed block: 49000 to 50000
+2025-10-07 14:17:38,113 - INFO - Total failed in this block: 	8 files
+2025-10-07 14:17:38,113 - INFO - Total time taken for this block: 98.74 seconds
+2025-10-07 14:17:38,114 - INFO - 
+2025-10-07 14:19:22,689 - INFO - Processed block: 50000 to 51000
+2025-10-07 14:19:22,689 - INFO - Total failed in this block: 	0 files
+2025-10-07 14:19:22,689 - INFO - Total time taken for this block: 104.57 seconds
+2025-10-07 14:19:22,689 - INFO - 
+2025-10-07 14:21:06,903 - INFO - Processed block: 51000 to 52000
+2025-10-07 14:21:06,903 - INFO - Total failed in this block: 	0 files
+2025-10-07 14:21:06,903 - INFO - Total time taken for this block: 104.21 seconds
+2025-10-07 14:21:06,903 - INFO - 
+2025-10-07 14:22:37,748 - INFO - Processed block: 52000 to 53000
+2025-10-07 14:22:37,748 - INFO - Total failed in this block: 	4 files
+2025-10-07 14:22:37,748 - INFO - Total time taken for this block: 90.84 seconds
+2025-10-07 14:22:37,748 - INFO - 
+2025-10-07 14:24:20,035 - INFO - Processed block: 53000 to 54000
+2025-10-07 14:24:20,035 - INFO - Total failed in this block: 	6 files
+2025-10-07 14:24:20,035 - INFO - Total time taken for this block: 102.28 seconds
+2025-10-07 14:24:20,035 - INFO - 
+2025-10-07 14:26:07,239 - INFO - Processed block: 54000 to 55000
+2025-10-07 14:26:07,239 - INFO - Total failed in this block: 	4 files
+2025-10-07 14:26:07,239 - INFO - Total time taken for this block: 107.2 seconds
+2025-10-07 14:26:07,239 - INFO - 
+2025-10-07 14:27:47,675 - INFO - Processed block: 55000 to 56000
+2025-10-07 14:27:47,675 - INFO - Total failed in this block: 	4 files
+2025-10-07 14:27:47,675 - INFO - Total time taken for this block: 100.43 seconds
+2025-10-07 14:27:47,675 - INFO - 
+2025-10-07 14:29:19,546 - INFO - Processed block: 56000 to 57000
+2025-10-07 14:29:19,546 - INFO - Total failed in this block: 	0 files
+2025-10-07 14:29:19,546 - INFO - Total time taken for this block: 91.87 seconds
+2025-10-07 14:29:19,546 - INFO - 
+2025-10-07 14:30:51,050 - INFO - Processed block: 57000 to 58000
+2025-10-07 14:30:51,050 - INFO - Total failed in this block: 	4 files
+2025-10-07 14:30:51,050 - INFO - Total time taken for this block: 91.5 seconds
+2025-10-07 14:30:51,050 - INFO - 
+2025-10-07 14:32:18,051 - INFO - Processed block: 58000 to 59000
+2025-10-07 14:32:18,051 - INFO - Total failed in this block: 	0 files
+2025-10-07 14:32:18,051 - INFO - Total time taken for this block: 87.0 seconds
+2025-10-07 14:32:18,051 - INFO - 
+2025-10-07 14:34:07,932 - INFO - Processed block: 59000 to 60000
+2025-10-07 14:34:07,932 - INFO - Total failed in this block: 	8 files
+2025-10-07 14:34:07,932 - INFO - Total time taken for this block: 109.88 seconds
+2025-10-07 14:34:07,932 - INFO - 
+2025-10-07 14:35:40,409 - INFO - Processed block: 60000 to 61000
+2025-10-07 14:35:40,409 - INFO - Total failed in this block: 	0 files
+2025-10-07 14:35:40,410 - INFO - Total time taken for this block: 92.48 seconds
+2025-10-07 14:35:40,410 - INFO - 
+2025-10-07 14:37:26,630 - INFO - Processed block: 61000 to 62000
+2025-10-07 14:37:26,630 - INFO - Total failed in this block: 	0 files
+2025-10-07 14:37:26,630 - INFO - Total time taken for this block: 106.22 seconds
+2025-10-07 14:37:26,630 - INFO - 
+2025-10-07 14:39:25,879 - INFO - Processed block: 62000 to 63000
+2025-10-07 14:39:25,879 - INFO - Total failed in this block: 	0 files
+2025-10-07 14:39:25,879 - INFO - Total time taken for this block: 119.25 seconds
+2025-10-07 14:39:25,879 - INFO - 
+2025-10-07 14:40:52,926 - INFO - Processed block: 63000 to 64000
+2025-10-07 14:40:52,926 - INFO - Total failed in this block: 	0 files
+2025-10-07 14:40:52,926 - INFO - Total time taken for this block: 87.05 seconds
+2025-10-07 14:40:52,926 - INFO - 
+2025-10-07 14:42:39,176 - INFO - Processed block: 64000 to 65000
+2025-10-07 14:42:39,176 - INFO - Total failed in this block: 	0 files
+2025-10-07 14:42:39,176 - INFO - Total time taken for this block: 106.25 seconds
+2025-10-07 14:42:39,176 - INFO - 
+2025-10-07 14:44:16,719 - INFO - Processed block: 65000 to 66000
+2025-10-07 14:44:16,719 - INFO - Total failed in this block: 	0 files
+2025-10-07 14:44:16,719 - INFO - Total time taken for this block: 97.54 seconds
+2025-10-07 14:44:16,719 - INFO - 
+2025-10-07 14:46:15,817 - INFO - Processed block: 66000 to 67000
+2025-10-07 14:46:15,817 - INFO - Total failed in this block: 	4 files
+2025-10-07 14:46:15,817 - INFO - Total time taken for this block: 119.1 seconds
+2025-10-07 14:46:15,817 - INFO - 
+2025-10-07 14:48:02,705 - INFO - Processed block: 67000 to 68000
+2025-10-07 14:48:02,705 - INFO - Total failed in this block: 	8 files
+2025-10-07 14:48:02,706 - INFO - Total time taken for this block: 106.89 seconds
+2025-10-07 14:48:02,706 - INFO - 
+2025-10-07 14:49:42,741 - INFO - Processed block: 68000 to 69000
+2025-10-07 14:49:42,741 - INFO - Total failed in this block: 	4 files
+2025-10-07 14:49:42,741 - INFO - Total time taken for this block: 100.03 seconds
+2025-10-07 14:49:42,741 - INFO - 
+2025-10-07 14:51:32,881 - INFO - Processed block: 69000 to 70000
+2025-10-07 14:51:32,881 - INFO - Total failed in this block: 	4 files
+2025-10-07 14:51:32,881 - INFO - Total time taken for this block: 110.14 seconds
+2025-10-07 14:51:32,881 - INFO - 
+2025-10-07 14:53:22,967 - INFO - Processed block: 70000 to 71000
+2025-10-07 14:53:22,967 - INFO - Total failed in this block: 	0 files
+2025-10-07 14:53:22,967 - INFO - Total time taken for this block: 110.08 seconds
+2025-10-07 14:53:22,967 - INFO - 
+2025-10-07 14:55:06,348 - INFO - Processed block: 71000 to 72000
+2025-10-07 14:55:06,348 - INFO - Total failed in this block: 	0 files
+2025-10-07 14:55:06,348 - INFO - Total time taken for this block: 103.38 seconds
+2025-10-07 14:55:06,349 - INFO - 
+2025-10-07 14:56:50,867 - INFO - Processed block: 72000 to 73000
+2025-10-07 14:56:50,867 - INFO - Total failed in this block: 	0 files
+2025-10-07 14:56:50,867 - INFO - Total time taken for this block: 104.52 seconds
+2025-10-07 14:56:50,867 - INFO - 
+2025-10-07 14:58:40,871 - INFO - Processed block: 73000 to 74000
+2025-10-07 14:58:40,872 - INFO - Total failed in this block: 	0 files
+2025-10-07 14:58:40,872 - INFO - Total time taken for this block: 110.0 seconds
+2025-10-07 14:58:40,872 - INFO - 
+2025-10-07 15:00:24,922 - INFO - Processed block: 74000 to 75000
+2025-10-07 15:00:24,922 - INFO - Total failed in this block: 	4 files
+2025-10-07 15:00:24,922 - INFO - Total time taken for this block: 104.05 seconds
+2025-10-07 15:00:24,922 - INFO - 
+2025-10-07 15:02:11,308 - INFO - Processed block: 75000 to 76000
+2025-10-07 15:02:11,308 - INFO - Total failed in this block: 	6 files
+2025-10-07 15:02:11,309 - INFO - Total time taken for this block: 106.39 seconds
+2025-10-07 15:02:11,309 - INFO - 
+2025-10-07 15:04:04,698 - INFO - Processed block: 76000 to 77000
+2025-10-07 15:04:04,698 - INFO - Total failed in this block: 	16 files
+2025-10-07 15:04:04,699 - INFO - Total time taken for this block: 113.39 seconds
+2025-10-07 15:04:04,699 - INFO - 
+2025-10-07 15:05:42,804 - INFO - Processed block: 77000 to 78000
+2025-10-07 15:05:42,804 - INFO - Total failed in this block: 	26 files
+2025-10-07 15:05:42,804 - INFO - Total time taken for this block: 98.1 seconds
+2025-10-07 15:05:42,804 - INFO - 
+2025-10-07 15:07:17,704 - INFO - Processed block: 78000 to 79000
+2025-10-07 15:07:17,704 - INFO - Total failed in this block: 	0 files
+2025-10-07 15:07:17,704 - INFO - Total time taken for this block: 94.9 seconds
+2025-10-07 15:07:17,704 - INFO - 
+2025-10-07 15:08:46,494 - INFO - Processed block: 79000 to 80000
+2025-10-07 15:08:46,494 - INFO - Total failed in this block: 	4 files
+2025-10-07 15:08:46,494 - INFO - Total time taken for this block: 88.79 seconds
+2025-10-07 15:08:46,494 - INFO - 
+2025-10-07 15:10:25,719 - INFO - Processed block: 80000 to 81000
+2025-10-07 15:10:25,719 - INFO - Total failed in this block: 	10 files
+2025-10-07 15:10:25,719 - INFO - Total time taken for this block: 99.22 seconds
+2025-10-07 15:10:25,719 - INFO - 
+2025-10-07 15:12:05,154 - INFO - Processed block: 81000 to 82000
+2025-10-07 15:12:05,154 - INFO - Total failed in this block: 	4 files
+2025-10-07 15:12:05,154 - INFO - Total time taken for this block: 99.43 seconds
+2025-10-07 15:12:05,154 - INFO - 
+2025-10-07 15:13:45,109 - INFO - Processed block: 82000 to 83000
+2025-10-07 15:13:45,109 - INFO - Total failed in this block: 	0 files
+2025-10-07 15:13:45,109 - INFO - Total time taken for this block: 99.95 seconds
+2025-10-07 15:13:45,109 - INFO - 
+2025-10-07 15:15:15,124 - INFO - Processed block: 83000 to 84000
+2025-10-07 15:15:15,124 - INFO - Total failed in this block: 	0 files
+2025-10-07 15:15:15,124 - INFO - Total time taken for this block: 90.01 seconds
+2025-10-07 15:15:15,124 - INFO - 
+2025-10-07 15:16:49,510 - INFO - Processed block: 84000 to 85000
+2025-10-07 15:16:49,510 - INFO - Total failed in this block: 	0 files
+2025-10-07 15:16:49,510 - INFO - Total time taken for this block: 94.39 seconds
+2025-10-07 15:16:49,510 - INFO - 
+2025-10-07 15:18:28,312 - INFO - Processed block: 85000 to 86000
+2025-10-07 15:18:28,312 - INFO - Total failed in this block: 	0 files
+2025-10-07 15:18:28,312 - INFO - Total time taken for this block: 98.8 seconds
+2025-10-07 15:18:28,312 - INFO - 
+2025-10-07 15:20:08,799 - INFO - Processed block: 86000 to 87000
+2025-10-07 15:20:08,799 - INFO - Total failed in this block: 	0 files
+2025-10-07 15:20:08,799 - INFO - Total time taken for this block: 100.49 seconds
+2025-10-07 15:20:08,799 - INFO - 
+2025-10-07 15:21:54,959 - INFO - Processed block: 87000 to 88000
+2025-10-07 15:21:54,959 - INFO - Total failed in this block: 	0 files
+2025-10-07 15:21:54,959 - INFO - Total time taken for this block: 106.16 seconds
+2025-10-07 15:21:54,959 - INFO - 
+2025-10-07 15:23:23,697 - INFO - Processed block: 88000 to 89000
+2025-10-07 15:23:23,697 - INFO - Total failed in this block: 	0 files
+2025-10-07 15:23:23,697 - INFO - Total time taken for this block: 88.74 seconds
+2025-10-07 15:23:23,697 - INFO - 
+2025-10-07 15:25:12,126 - INFO - Processed block: 89000 to 90000
+2025-10-07 15:25:12,126 - INFO - Total failed in this block: 	0 files
+2025-10-07 15:25:12,126 - INFO - Total time taken for this block: 108.43 seconds
+2025-10-07 15:25:12,126 - INFO - 
+2025-10-07 15:26:48,598 - INFO - Processed block: 90000 to 91000
+2025-10-07 15:26:48,598 - INFO - Total failed in this block: 	4 files
+2025-10-07 15:26:48,598 - INFO - Total time taken for this block: 96.47 seconds
+2025-10-07 15:26:48,599 - INFO - 
+2025-10-07 15:28:38,273 - INFO - Processed block: 91000 to 92000
+2025-10-07 15:28:38,273 - INFO - Total failed in this block: 	0 files
+2025-10-07 15:28:38,273 - INFO - Total time taken for this block: 109.67 seconds
+2025-10-07 15:28:38,273 - INFO - 
+2025-10-07 15:30:14,930 - INFO - Processed block: 92000 to 93000
+2025-10-07 15:30:14,930 - INFO - Total failed in this block: 	0 files
+2025-10-07 15:30:14,930 - INFO - Total time taken for this block: 96.66 seconds
+2025-10-07 15:30:14,930 - INFO - 
+2025-10-07 15:31:58,205 - INFO - Processed block: 93000 to 94000
+2025-10-07 15:31:58,205 - INFO - Total failed in this block: 	0 files
+2025-10-07 15:31:58,206 - INFO - Total time taken for this block: 103.27 seconds
+2025-10-07 15:31:58,206 - INFO - 
+2025-10-07 15:33:50,618 - INFO - Processed block: 94000 to 95000
+2025-10-07 15:33:50,618 - INFO - Total failed in this block: 	0 files
+2025-10-07 15:33:50,618 - INFO - Total time taken for this block: 112.41 seconds
+2025-10-07 15:33:50,618 - INFO - 
+2025-10-07 15:35:45,999 - INFO - Processed block: 95000 to 96000
+2025-10-07 15:35:45,999 - INFO - Total failed in this block: 	0 files
+2025-10-07 15:35:45,999 - INFO - Total time taken for this block: 115.38 seconds
+2025-10-07 15:35:45,999 - INFO - 
+2025-10-07 15:37:23,390 - INFO - Processed block: 96000 to 97000
+2025-10-07 15:37:23,391 - INFO - Total failed in this block: 	0 files
+2025-10-07 15:37:23,391 - INFO - Total time taken for this block: 97.39 seconds
+2025-10-07 15:37:23,391 - INFO - 
+2025-10-07 15:39:04,159 - INFO - Processed block: 97000 to 98000
+2025-10-07 15:39:04,159 - INFO - Total failed in this block: 	0 files
+2025-10-07 15:39:04,159 - INFO - Total time taken for this block: 100.77 seconds
+2025-10-07 15:39:04,159 - INFO - 
+2025-10-07 15:40:43,082 - INFO - Processed block: 98000 to 99000
+2025-10-07 15:40:43,082 - INFO - Total failed in this block: 	0 files
+2025-10-07 15:40:43,082 - INFO - Total time taken for this block: 98.92 seconds
+2025-10-07 15:40:43,082 - INFO - 
+2025-10-07 15:42:28,743 - INFO - Processed block: 99000 to 100000
+2025-10-07 15:42:28,744 - INFO - Total failed in this block: 	0 files
+2025-10-07 15:42:28,744 - INFO - Total time taken for this block: 105.66 seconds
+2025-10-07 15:42:28,744 - INFO - 
+2025-10-07 15:44:32,689 - INFO - Processed block: 100000 to 101000
+2025-10-07 15:44:32,689 - INFO - Total failed in this block: 	0 files
+2025-10-07 15:44:32,689 - INFO - Total time taken for this block: 123.94 seconds
+2025-10-07 15:44:32,689 - INFO - 
+2025-10-07 15:46:10,735 - INFO - Processed block: 101000 to 102000
+2025-10-07 15:46:10,735 - INFO - Total failed in this block: 	0 files
+2025-10-07 15:46:10,735 - INFO - Total time taken for this block: 98.05 seconds
+2025-10-07 15:46:10,735 - INFO - 
+2025-10-07 15:47:35,258 - INFO - Processed block: 102000 to 103000
+2025-10-07 15:47:35,258 - INFO - Total failed in this block: 	0 files
+2025-10-07 15:47:35,258 - INFO - Total time taken for this block: 84.52 seconds
+2025-10-07 15:47:35,258 - INFO - 
+2025-10-07 15:49:14,956 - INFO - Processed block: 103000 to 104000
+2025-10-07 15:49:14,956 - INFO - Total failed in this block: 	0 files
+2025-10-07 15:49:14,956 - INFO - Total time taken for this block: 99.7 seconds
+2025-10-07 15:49:14,956 - INFO - 
+2025-10-07 15:50:48,649 - INFO - Processed block: 104000 to 105000
+2025-10-07 15:50:48,649 - INFO - Total failed in this block: 	0 files
+2025-10-07 15:50:48,649 - INFO - Total time taken for this block: 93.69 seconds
+2025-10-07 15:50:48,649 - INFO - 
+2025-10-07 15:52:29,541 - INFO - Processed block: 105000 to 106000
+2025-10-07 15:52:29,541 - INFO - Total failed in this block: 	6 files
+2025-10-07 15:52:29,542 - INFO - Total time taken for this block: 100.89 seconds
+2025-10-07 15:52:29,542 - INFO - 
+2025-10-07 15:53:46,911 - INFO - Processed block: 106000 to 107000
+2025-10-07 15:53:46,911 - INFO - Total failed in this block: 	0 files
+2025-10-07 15:53:46,911 - INFO - Total time taken for this block: 77.37 seconds
+2025-10-07 15:53:46,912 - INFO - 
+2025-10-07 15:55:24,457 - INFO - Processed block: 107000 to 108000
+2025-10-07 15:55:24,457 - INFO - Total failed in this block: 	0 files
+2025-10-07 15:55:24,457 - INFO - Total time taken for this block: 97.54 seconds
+2025-10-07 15:55:24,457 - INFO - 
+2025-10-07 15:56:54,533 - INFO - Processed block: 108000 to 109000
+2025-10-07 15:56:54,533 - INFO - Total failed in this block: 	0 files
+2025-10-07 15:56:54,533 - INFO - Total time taken for this block: 90.07 seconds
+2025-10-07 15:56:54,533 - INFO - 
+2025-10-07 15:58:23,346 - INFO - Processed block: 109000 to 110000
+2025-10-07 15:58:23,346 - INFO - Total failed in this block: 	0 files
+2025-10-07 15:58:23,346 - INFO - Total time taken for this block: 88.81 seconds
+2025-10-07 15:58:23,346 - INFO - 
+2025-10-07 15:59:57,044 - INFO - Processed block: 110000 to 111000
+2025-10-07 15:59:57,044 - INFO - Total failed in this block: 	0 files
+2025-10-07 15:59:57,044 - INFO - Total time taken for this block: 93.7 seconds
+2025-10-07 15:59:57,044 - INFO - 
+2025-10-07 16:01:08,939 - INFO - Processed block: 111000 to 112000
+2025-10-07 16:01:08,939 - INFO - Total failed in this block: 	0 files
+2025-10-07 16:01:08,939 - INFO - Total time taken for this block: 71.89 seconds
+2025-10-07 16:01:08,939 - INFO - 
+2025-10-07 16:02:45,267 - INFO - Processed block: 112000 to 113000
+2025-10-07 16:02:45,267 - INFO - Total failed in this block: 	0 files
+2025-10-07 16:02:45,267 - INFO - Total time taken for this block: 96.33 seconds
+2025-10-07 16:02:45,267 - INFO - 
+2025-10-07 16:04:14,067 - INFO - Processed block: 113000 to 114000
+2025-10-07 16:04:14,067 - INFO - Total failed in this block: 	0 files
+2025-10-07 16:04:14,067 - INFO - Total time taken for this block: 88.8 seconds
+2025-10-07 16:04:14,067 - INFO - 
+2025-10-07 16:05:50,053 - INFO - Processed block: 114000 to 115000
+2025-10-07 16:05:50,053 - INFO - Total failed in this block: 	0 files
+2025-10-07 16:05:50,053 - INFO - Total time taken for this block: 95.99 seconds
+2025-10-07 16:05:50,053 - INFO - 
+2025-10-07 16:07:22,619 - INFO - Processed block: 115000 to 116000
+2025-10-07 16:07:22,619 - INFO - Total failed in this block: 	0 files
+2025-10-07 16:07:22,619 - INFO - Total time taken for this block: 92.56 seconds
+2025-10-07 16:07:22,619 - INFO - 
+2025-10-07 16:08:49,981 - INFO - Processed block: 116000 to 117000
+2025-10-07 16:08:49,981 - INFO - Total failed in this block: 	0 files
+2025-10-07 16:08:49,981 - INFO - Total time taken for this block: 87.36 seconds
+2025-10-07 16:08:49,981 - INFO - 
+2025-10-07 16:10:19,152 - INFO - Processed block: 117000 to 118000
+2025-10-07 16:10:19,152 - INFO - Total failed in this block: 	0 files
+2025-10-07 16:10:19,152 - INFO - Total time taken for this block: 89.17 seconds
+2025-10-07 16:10:19,152 - INFO - 
+2025-10-07 16:11:54,606 - INFO - Processed block: 118000 to 119000
+2025-10-07 16:11:54,606 - INFO - Total failed in this block: 	0 files
+2025-10-07 16:11:54,606 - INFO - Total time taken for this block: 95.45 seconds
+2025-10-07 16:11:54,606 - INFO - 
+2025-10-07 16:13:34,222 - INFO - Processed block: 119000 to 120000
+2025-10-07 16:13:34,222 - INFO - Total failed in this block: 	0 files
+2025-10-07 16:13:34,222 - INFO - Total time taken for this block: 99.62 seconds
+2025-10-07 16:13:34,222 - INFO - 
+2025-10-07 16:15:08,635 - INFO - Processed block: 120000 to 121000
+2025-10-07 16:15:08,635 - INFO - Total failed in this block: 	4 files
+2025-10-07 16:15:08,635 - INFO - Total time taken for this block: 94.41 seconds
+2025-10-07 16:15:08,635 - INFO - 
+2025-10-07 16:16:44,814 - INFO - Processed block: 121000 to 122000
+2025-10-07 16:16:44,814 - INFO - Total failed in this block: 	0 files
+2025-10-07 16:16:44,814 - INFO - Total time taken for this block: 96.18 seconds
+2025-10-07 16:16:44,814 - INFO - 
+2025-10-07 16:18:22,298 - INFO - Processed block: 122000 to 123000
+2025-10-07 16:18:22,298 - INFO - Total failed in this block: 	8 files
+2025-10-07 16:18:22,298 - INFO - Total time taken for this block: 97.48 seconds
+2025-10-07 16:18:22,298 - INFO - 
+2025-10-07 16:20:01,197 - INFO - Processed block: 123000 to 124000
+2025-10-07 16:20:01,197 - INFO - Total failed in this block: 	0 files
+2025-10-07 16:20:01,197 - INFO - Total time taken for this block: 98.9 seconds
+2025-10-07 16:20:01,197 - INFO - 
+2025-10-07 16:21:33,339 - INFO - Processed block: 124000 to 125000
+2025-10-07 16:21:33,339 - INFO - Total failed in this block: 	2 files
+2025-10-07 16:21:33,339 - INFO - Total time taken for this block: 92.14 seconds
+2025-10-07 16:21:33,339 - INFO - 
+2025-10-07 16:23:04,844 - INFO - Processed block: 125000 to 126000
+2025-10-07 16:23:04,844 - INFO - Total failed in this block: 	0 files
+2025-10-07 16:23:04,844 - INFO - Total time taken for this block: 91.5 seconds
+2025-10-07 16:23:04,844 - INFO - 
+2025-10-07 16:24:32,795 - INFO - Processed block: 126000 to 127000
+2025-10-07 16:24:32,795 - INFO - Total failed in this block: 	0 files
+2025-10-07 16:24:32,795 - INFO - Total time taken for this block: 87.95 seconds
+2025-10-07 16:24:32,795 - INFO - 
+2025-10-07 16:26:03,636 - INFO - Processed block: 127000 to 128000
+2025-10-07 16:26:03,636 - INFO - Total failed in this block: 	0 files
+2025-10-07 16:26:03,636 - INFO - Total time taken for this block: 90.84 seconds
+2025-10-07 16:26:03,636 - INFO - 
+2025-10-07 16:27:37,401 - INFO - Processed block: 128000 to 129000
+2025-10-07 16:27:37,401 - INFO - Total failed in this block: 	0 files
+2025-10-07 16:27:37,401 - INFO - Total time taken for this block: 93.76 seconds
+2025-10-07 16:27:37,401 - INFO - 
+2025-10-07 16:29:11,095 - INFO - Processed block: 129000 to 130000
+2025-10-07 16:29:11,096 - INFO - Total failed in this block: 	0 files
+2025-10-07 16:29:11,096 - INFO - Total time taken for this block: 93.69 seconds
+2025-10-07 16:29:11,096 - INFO - 
+2025-10-07 16:30:51,124 - INFO - Processed block: 130000 to 131000
+2025-10-07 16:30:51,124 - INFO - Total failed in this block: 	0 files
+2025-10-07 16:30:51,124 - INFO - Total time taken for this block: 100.03 seconds
+2025-10-07 16:30:51,124 - INFO - 
+2025-10-07 16:32:18,482 - INFO - Processed block: 131000 to 132000
+2025-10-07 16:32:18,482 - INFO - Total failed in this block: 	0 files
+2025-10-07 16:32:18,482 - INFO - Total time taken for this block: 87.36 seconds
+2025-10-07 16:32:18,482 - INFO - 
+2025-10-07 16:33:54,872 - INFO - Processed block: 132000 to 133000
+2025-10-07 16:33:54,872 - INFO - Total failed in this block: 	0 files
+2025-10-07 16:33:54,872 - INFO - Total time taken for this block: 96.39 seconds
+2025-10-07 16:33:54,872 - INFO - 
+2025-10-07 16:35:24,262 - INFO - Processed block: 133000 to 134000
+2025-10-07 16:35:24,262 - INFO - Total failed in this block: 	0 files
+2025-10-07 16:35:24,262 - INFO - Total time taken for this block: 89.39 seconds
+2025-10-07 16:35:24,263 - INFO - 
+2025-10-07 16:36:59,837 - INFO - Processed block: 134000 to 135000
+2025-10-07 16:36:59,837 - INFO - Total failed in this block: 	0 files
+2025-10-07 16:36:59,837 - INFO - Total time taken for this block: 95.57 seconds
+2025-10-07 16:36:59,837 - INFO - 
+2025-10-07 16:38:52,573 - INFO - Processed block: 135000 to 136000
+2025-10-07 16:38:52,573 - INFO - Total failed in this block: 	4 files
+2025-10-07 16:38:52,573 - INFO - Total time taken for this block: 112.74 seconds
+2025-10-07 16:38:52,573 - INFO - 
+2025-10-07 16:40:35,830 - INFO - Processed block: 136000 to 137000
+2025-10-07 16:40:35,830 - INFO - Total failed in this block: 	4 files
+2025-10-07 16:40:35,830 - INFO - Total time taken for this block: 103.26 seconds
+2025-10-07 16:40:35,830 - INFO - 
+2025-10-07 16:42:01,605 - INFO - Processed block: 137000 to 138000
+2025-10-07 16:42:01,605 - INFO - Total failed in this block: 	0 files
+2025-10-07 16:42:01,605 - INFO - Total time taken for this block: 85.77 seconds
+2025-10-07 16:42:01,605 - INFO - 
+2025-10-07 16:43:30,754 - INFO - Processed block: 138000 to 139000
+2025-10-07 16:43:30,754 - INFO - Total failed in this block: 	0 files
+2025-10-07 16:43:30,754 - INFO - Total time taken for this block: 89.15 seconds
+2025-10-07 16:43:30,754 - INFO - 
+2025-10-07 16:45:02,137 - INFO - Processed block: 139000 to 140000
+2025-10-07 16:45:02,137 - INFO - Total failed in this block: 	0 files
+2025-10-07 16:45:02,137 - INFO - Total time taken for this block: 91.38 seconds
+2025-10-07 16:45:02,138 - INFO - 
+2025-10-07 16:46:40,432 - INFO - Processed block: 140000 to 141000
+2025-10-07 16:46:40,432 - INFO - Total failed in this block: 	0 files
+2025-10-07 16:46:40,432 - INFO - Total time taken for this block: 98.29 seconds
+2025-10-07 16:46:40,432 - INFO - 
+2025-10-07 16:48:16,212 - INFO - Processed block: 141000 to 142000
+2025-10-07 16:48:16,212 - INFO - Total failed in this block: 	0 files
+2025-10-07 16:48:16,212 - INFO - Total time taken for this block: 95.78 seconds
+2025-10-07 16:48:16,212 - INFO - 
+2025-10-07 16:49:52,970 - INFO - Processed block: 142000 to 143000
+2025-10-07 16:49:52,970 - INFO - Total failed in this block: 	0 files
+2025-10-07 16:49:52,970 - INFO - Total time taken for this block: 96.76 seconds
+2025-10-07 16:49:52,970 - INFO - 
+2025-10-07 16:51:28,864 - INFO - Processed block: 143000 to 144000
+2025-10-07 16:51:28,864 - INFO - Total failed in this block: 	8 files
+2025-10-07 16:51:28,864 - INFO - Total time taken for this block: 95.89 seconds
+2025-10-07 16:51:28,864 - INFO - 
+2025-10-07 16:52:58,866 - INFO - Processed block: 144000 to 145000
+2025-10-07 16:52:58,866 - INFO - Total failed in this block: 	0 files
+2025-10-07 16:52:58,866 - INFO - Total time taken for this block: 90.0 seconds
+2025-10-07 16:52:58,866 - INFO - 
+2025-10-07 16:54:31,526 - INFO - Processed block: 145000 to 146000
+2025-10-07 16:54:31,527 - INFO - Total failed in this block: 	0 files
+2025-10-07 16:54:31,527 - INFO - Total time taken for this block: 92.66 seconds
+2025-10-07 16:54:31,527 - INFO - 
+2025-10-07 16:55:58,680 - INFO - Processed block: 146000 to 147000
+2025-10-07 16:55:58,681 - INFO - Total failed in this block: 	0 files
+2025-10-07 16:55:58,681 - INFO - Total time taken for this block: 87.15 seconds
+2025-10-07 16:55:58,681 - INFO - 
+2025-10-07 16:57:32,761 - INFO - Processed block: 147000 to 148000
+2025-10-07 16:57:32,761 - INFO - Total failed in this block: 	16 files
+2025-10-07 16:57:32,761 - INFO - Total time taken for this block: 94.08 seconds
+2025-10-07 16:57:32,761 - INFO - 
+2025-10-07 16:59:14,006 - INFO - Processed block: 148000 to 149000
+2025-10-07 16:59:14,006 - INFO - Total failed in this block: 	0 files
+2025-10-07 16:59:14,006 - INFO - Total time taken for this block: 101.24 seconds
+2025-10-07 16:59:14,006 - INFO - 
+2025-10-07 17:00:50,144 - INFO - Processed block: 149000 to 150000
+2025-10-07 17:00:50,144 - INFO - Total failed in this block: 	4 files
+2025-10-07 17:00:50,145 - INFO - Total time taken for this block: 96.14 seconds
+2025-10-07 17:00:50,145 - INFO - 
+2025-10-07 17:02:35,343 - INFO - Processed block: 150000 to 151000
+2025-10-07 17:02:35,344 - INFO - Total failed in this block: 	0 files
+2025-10-07 17:02:35,344 - INFO - Total time taken for this block: 105.2 seconds
+2025-10-07 17:02:35,344 - INFO - 
+2025-10-07 17:04:23,579 - INFO - Processed block: 151000 to 152000
+2025-10-07 17:04:23,579 - INFO - Total failed in this block: 	0 files
+2025-10-07 17:04:23,579 - INFO - Total time taken for this block: 108.23 seconds
+2025-10-07 17:04:23,579 - INFO - 
+2025-10-07 17:06:05,144 - INFO - Processed block: 152000 to 153000
+2025-10-07 17:06:05,144 - INFO - Total failed in this block: 	8 files
+2025-10-07 17:06:05,144 - INFO - Total time taken for this block: 101.56 seconds
+2025-10-07 17:06:05,145 - INFO - 
+2025-10-07 17:07:48,750 - INFO - Processed block: 153000 to 154000
+2025-10-07 17:07:48,750 - INFO - Total failed in this block: 	6 files
+2025-10-07 17:07:48,750 - INFO - Total time taken for this block: 103.6 seconds
+2025-10-07 17:07:48,750 - INFO - 
+2025-10-07 17:09:27,966 - INFO - Processed block: 154000 to 155000
+2025-10-07 17:09:27,966 - INFO - Total failed in this block: 	0 files
+2025-10-07 17:09:27,966 - INFO - Total time taken for this block: 89.45 seconds
+2025-10-07 17:09:27,966 - INFO - 
+2025-10-07 17:11:10,413 - INFO - Processed block: 155000 to 156000
+2025-10-07 17:11:10,413 - INFO - Total failed in this block: 	6 files
+2025-10-07 17:11:10,413 - INFO - Total time taken for this block: 102.45 seconds
+2025-10-07 17:11:10,413 - INFO - 
+2025-10-07 17:12:39,967 - INFO - Processed block: 156000 to 157000
+2025-10-07 17:12:39,967 - INFO - Total failed in this block: 	4 files
+2025-10-07 17:12:39,967 - INFO - Total time taken for this block: 89.55 seconds
+2025-10-07 17:12:39,967 - INFO - 
+2025-10-07 17:14:13,983 - INFO - Processed block: 157000 to 158000
+2025-10-07 17:14:13,983 - INFO - Total failed in this block: 	0 files
+2025-10-07 17:14:13,983 - INFO - Total time taken for this block: 94.01 seconds
+2025-10-07 17:14:13,983 - INFO - 
+2025-10-07 17:15:44,758 - INFO - Processed block: 158000 to 159000
+2025-10-07 17:15:44,758 - INFO - Total failed in this block: 	0 files
+2025-10-07 17:15:44,758 - INFO - Total time taken for this block: 90.77 seconds
+2025-10-07 17:15:44,758 - INFO - 
+2025-10-07 17:17:18,815 - INFO - Processed block: 159000 to 160000
+2025-10-07 17:17:18,815 - INFO - Total failed in this block: 	12 files
+2025-10-07 17:17:18,815 - INFO - Total time taken for this block: 94.06 seconds
+2025-10-07 17:17:18,815 - INFO - 
+2025-10-07 17:18:45,659 - INFO - Processed block: 160000 to 161000
+2025-10-07 17:18:45,659 - INFO - Total failed in this block: 	0 files
+2025-10-07 17:18:45,659 - INFO - Total time taken for this block: 86.84 seconds
+2025-10-07 17:18:45,659 - INFO - 
+2025-10-07 17:20:17,380 - INFO - Processed block: 161000 to 162000
+2025-10-07 17:20:17,380 - INFO - Total failed in this block: 	0 files
+2025-10-07 17:20:17,380 - INFO - Total time taken for this block: 91.72 seconds
+2025-10-07 17:20:17,380 - INFO - 
+2025-10-07 17:21:45,042 - INFO - Processed block: 162000 to 163000
+2025-10-07 17:21:45,042 - INFO - Total failed in this block: 	8 files
+2025-10-07 17:21:45,042 - INFO - Total time taken for this block: 87.66 seconds
+2025-10-07 17:21:45,042 - INFO - 
+2025-10-07 17:23:07,761 - INFO - Processed block: 163000 to 164000
+2025-10-07 17:23:07,761 - INFO - Total failed in this block: 	0 files
+2025-10-07 17:23:07,761 - INFO - Total time taken for this block: 82.72 seconds
+2025-10-07 17:23:07,761 - INFO - 
+2025-10-07 17:24:33,944 - INFO - Processed block: 164000 to 165000
+2025-10-07 17:24:33,945 - INFO - Total failed in this block: 	0 files
+2025-10-07 17:24:33,945 - INFO - Total time taken for this block: 86.18 seconds
+2025-10-07 17:24:33,945 - INFO - 
+2025-10-07 17:26:00,692 - INFO - Processed block: 165000 to 166000
+2025-10-07 17:26:00,692 - INFO - Total failed in this block: 	0 files
+2025-10-07 17:26:00,692 - INFO - Total time taken for this block: 86.75 seconds
+2025-10-07 17:26:00,692 - INFO - 
+2025-10-07 17:27:30,953 - INFO - Processed block: 166000 to 167000
+2025-10-07 17:27:30,954 - INFO - Total failed in this block: 	4 files
+2025-10-07 17:27:30,954 - INFO - Total time taken for this block: 90.26 seconds
+2025-10-07 17:27:30,954 - INFO - 
+2025-10-07 17:29:00,404 - INFO - Processed block: 167000 to 168000
+2025-10-07 17:29:00,404 - INFO - Total failed in this block: 	4 files
+2025-10-07 17:29:00,404 - INFO - Total time taken for this block: 89.45 seconds
+2025-10-07 17:29:00,404 - INFO - 
+2025-10-07 17:30:20,930 - INFO - Processed block: 168000 to 169000
+2025-10-07 17:30:20,930 - INFO - Total failed in this block: 	0 files
+2025-10-07 17:30:20,930 - INFO - Total time taken for this block: 80.52 seconds
+2025-10-07 17:30:20,930 - INFO - 
+2025-10-07 17:31:46,989 - INFO - Processed block: 169000 to 170000
+2025-10-07 17:31:46,989 - INFO - Total failed in this block: 	6 files
+2025-10-07 17:31:46,989 - INFO - Total time taken for this block: 86.06 seconds
+2025-10-07 17:31:46,989 - INFO - 
+2025-10-07 17:33:21,742 - INFO - Processed block: 170000 to 171000
+2025-10-07 17:33:21,742 - INFO - Total failed in this block: 	36 files
+2025-10-07 17:33:21,742 - INFO - Total time taken for this block: 94.75 seconds
+2025-10-07 17:33:21,742 - INFO - 
+2025-10-07 17:35:03,985 - INFO - Processed block: 171000 to 172000
+2025-10-07 17:35:03,985 - INFO - Total failed in this block: 	4 files
+2025-10-07 17:35:03,985 - INFO - Total time taken for this block: 102.24 seconds
+2025-10-07 17:35:03,985 - INFO - 
+2025-10-07 17:36:31,172 - INFO - Processed block: 172000 to 173000
+2025-10-07 17:36:31,172 - INFO - Total failed in this block: 	0 files
+2025-10-07 17:36:31,172 - INFO - Total time taken for this block: 87.19 seconds
+2025-10-07 17:36:31,172 - INFO - 
+2025-10-07 17:38:02,225 - INFO - Processed block: 173000 to 174000
+2025-10-07 17:38:02,225 - INFO - Total failed in this block: 	0 files
+2025-10-07 17:38:02,225 - INFO - Total time taken for this block: 91.05 seconds
+2025-10-07 17:38:02,225 - INFO - 
+2025-10-07 17:39:56,872 - INFO - Processed block: 174000 to 175000
+2025-10-07 17:39:56,872 - INFO - Total failed in this block: 	0 files
+2025-10-07 17:39:56,872 - INFO - Total time taken for this block: 114.64 seconds
+2025-10-07 17:39:56,872 - INFO - 
+2025-10-07 17:41:30,875 - INFO - Processed block: 175000 to 176000
+2025-10-07 17:41:30,875 - INFO - Total failed in this block: 	0 files
+2025-10-07 17:41:30,875 - INFO - Total time taken for this block: 94.0 seconds
+2025-10-07 17:41:30,875 - INFO - 
+2025-10-07 17:43:17,902 - INFO - Processed block: 176000 to 177000
+2025-10-07 17:43:17,902 - INFO - Total failed in this block: 	8 files
+2025-10-07 17:43:17,902 - INFO - Total time taken for this block: 107.02 seconds
+2025-10-07 17:43:17,902 - INFO - 
+2025-10-07 20:30:04,404 - INFO - Processed block: 177000 to 178000
+2025-10-07 20:30:04,404 - INFO - Total failed in this block: 	8 files
+2025-10-07 20:30:04,404 - INFO - Total time taken for this block: 10006.5 seconds
+2025-10-07 20:30:04,404 - INFO - 
+2025-10-07 20:32:23,490 - INFO - Processed block: 178000 to 179000
+2025-10-07 20:32:23,490 - INFO - Total failed in this block: 	0 files
+2025-10-07 20:32:23,490 - INFO - Total time taken for this block: 139.08 seconds
+2025-10-07 20:32:23,490 - INFO - 
+2025-10-07 20:34:24,575 - INFO - Processed block: 179000 to 180000
+2025-10-07 20:34:24,576 - INFO - Total failed in this block: 	0 files
+2025-10-07 20:34:24,576 - INFO - Total time taken for this block: 121.08 seconds
+2025-10-07 20:34:24,576 - INFO - 
+2025-10-07 20:36:37,452 - INFO - Processed block: 180000 to 181000
+2025-10-07 20:36:37,452 - INFO - Total failed in this block: 	0 files
+2025-10-07 20:36:37,452 - INFO - Total time taken for this block: 132.88 seconds
+2025-10-07 20:36:37,452 - INFO - 
+2025-10-07 20:39:21,739 - INFO - Processed block: 181000 to 182000
+2025-10-07 20:39:21,739 - INFO - Total failed in this block: 	6 files
+2025-10-07 20:39:21,739 - INFO - Total time taken for this block: 164.29 seconds
+2025-10-07 20:39:21,740 - INFO - 
+2025-10-07 20:41:30,787 - INFO - Processed block: 182000 to 183000
+2025-10-07 20:41:30,787 - INFO - Total failed in this block: 	8 files
+2025-10-07 20:41:30,787 - INFO - Total time taken for this block: 129.05 seconds
+2025-10-07 20:41:30,787 - INFO - 
+2025-10-07 20:43:33,670 - INFO - Processed block: 183000 to 184000
+2025-10-07 20:43:33,670 - INFO - Total failed in this block: 	0 files
+2025-10-07 20:43:33,670 - INFO - Total time taken for this block: 122.88 seconds
+2025-10-07 20:43:33,670 - INFO - 
+2025-10-07 20:45:23,511 - INFO - Processed block: 184000 to 185000
+2025-10-07 20:45:23,511 - INFO - Total failed in this block: 	4 files
+2025-10-07 20:45:23,511 - INFO - Total time taken for this block: 109.84 seconds
+2025-10-07 20:45:23,511 - INFO - 
+2025-10-07 20:47:11,374 - INFO - Processed block: 185000 to 186000
+2025-10-07 20:47:11,374 - INFO - Total failed in this block: 	0 files
+2025-10-07 20:47:11,374 - INFO - Total time taken for this block: 107.86 seconds
+2025-10-07 20:47:11,374 - INFO - 
+2025-10-07 20:48:44,389 - INFO - Processed block: 186000 to 187000
+2025-10-07 20:48:44,390 - INFO - Total failed in this block: 	0 files
+2025-10-07 20:48:44,390 - INFO - Total time taken for this block: 93.01 seconds
+2025-10-07 20:48:44,390 - INFO - 
+2025-10-07 20:50:26,044 - INFO - Processed block: 187000 to 188000
+2025-10-07 20:50:26,044 - INFO - Total failed in this block: 	0 files
+2025-10-07 20:50:26,044 - INFO - Total time taken for this block: 101.65 seconds
+2025-10-07 20:50:26,044 - INFO - 
+2025-10-07 20:52:20,177 - INFO - Processed block: 188000 to 189000
+2025-10-07 20:52:20,178 - INFO - Total failed in this block: 	0 files
+2025-10-07 20:52:20,178 - INFO - Total time taken for this block: 114.13 seconds
+2025-10-07 20:52:20,178 - INFO - 
+2025-10-07 20:54:01,672 - INFO - Processed block: 189000 to 190000
+2025-10-07 20:54:01,672 - INFO - Total failed in this block: 	0 files
+2025-10-07 20:54:01,672 - INFO - Total time taken for this block: 101.49 seconds
+2025-10-07 20:54:01,672 - INFO - 
+2025-10-07 20:55:42,090 - INFO - Processed block: 190000 to 191000
+2025-10-07 20:55:42,090 - INFO - Total failed in this block: 	0 files
+2025-10-07 20:55:42,090 - INFO - Total time taken for this block: 100.42 seconds
+2025-10-07 20:55:42,090 - INFO - 
+2025-10-07 20:57:21,712 - INFO - Processed block: 191000 to 192000
+2025-10-07 20:57:21,712 - INFO - Total failed in this block: 	4 files
+2025-10-07 20:57:21,712 - INFO - Total time taken for this block: 99.62 seconds
+2025-10-07 20:57:21,712 - INFO - 
+2025-10-07 20:59:11,453 - INFO - Processed block: 192000 to 193000
+2025-10-07 20:59:11,453 - INFO - Total failed in this block: 	8 files
+2025-10-07 20:59:11,453 - INFO - Total time taken for this block: 109.74 seconds
+2025-10-07 20:59:11,454 - INFO - 
+2025-10-07 21:00:48,702 - INFO - Processed block: 193000 to 194000
+2025-10-07 21:00:48,702 - INFO - Total failed in this block: 	0 files
+2025-10-07 21:00:48,702 - INFO - Total time taken for this block: 97.25 seconds
+2025-10-07 21:00:48,702 - INFO - 
+2025-10-07 21:02:27,877 - INFO - Processed block: 194000 to 195000
+2025-10-07 21:02:27,877 - INFO - Total failed in this block: 	0 files
+2025-10-07 21:02:27,877 - INFO - Total time taken for this block: 99.17 seconds
+2025-10-07 21:02:27,877 - INFO - 
+2025-10-07 21:04:16,594 - INFO - Processed block: 195000 to 196000
+2025-10-07 21:04:16,595 - INFO - Total failed in this block: 	0 files
+2025-10-07 21:04:16,595 - INFO - Total time taken for this block: 108.72 seconds
+2025-10-07 21:04:16,595 - INFO - 
+2025-10-07 21:06:08,719 - INFO - Processed block: 196000 to 197000
+2025-10-07 21:06:08,719 - INFO - Total failed in this block: 	2 files
+2025-10-07 21:06:08,719 - INFO - Total time taken for this block: 112.12 seconds
+2025-10-07 21:06:08,719 - INFO - 
+2025-10-07 21:07:46,080 - INFO - Processed block: 197000 to 198000
+2025-10-07 21:07:46,080 - INFO - Total failed in this block: 	0 files
+2025-10-07 21:07:46,080 - INFO - Total time taken for this block: 97.36 seconds
+2025-10-07 21:07:46,080 - INFO - 
+2025-10-07 21:09:21,380 - INFO - Processed block: 198000 to 199000
+2025-10-07 21:09:21,380 - INFO - Total failed in this block: 	6 files
+2025-10-07 21:09:21,380 - INFO - Total time taken for this block: 95.3 seconds
+2025-10-07 21:09:21,380 - INFO - 
+2025-10-07 21:11:00,309 - INFO - Processed block: 199000 to 200000
+2025-10-07 21:11:00,309 - INFO - Total failed in this block: 	0 files
+2025-10-07 21:11:00,309 - INFO - Total time taken for this block: 98.93 seconds
+2025-10-07 21:11:00,309 - INFO - 
+2025-10-07 21:11:00,309 - INFO - -------------------------------------------------------------------------------------
+2025-10-07 21:11:00,309 - INFO - Number of pid of original input file: 200000
+2025-10-07 21:11:00,309 - INFO - Number of pid after getting rid of dups: 200000
+2025-10-07 21:11:00,309 - INFO - Total file handled: 46853
+2025-10-07 21:11:00,309 - INFO - Total failed cases: 0
+2025-10-07 21:11:00,309 - INFO - Total client errors (4xx): 853
+2025-10-07 21:11:00,309 - INFO - Total time taken: 14581.71
+2025-10-07 21:11:00,309 - INFO - -------------------------------------------------------------------------------------
